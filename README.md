@@ -50,7 +50,7 @@ Total Value
 Label (Fraud / Genuine)
 ⚙️ Installation
 # Clone repository
-git clone https://github.com/your-username/your-repo-name.git
+https://github.com/Sureshkumar8795/Insider-Trading-Fraud-Detection-using-Machine-Learning-Deep-Learning.git
 
 cd your-repo-name
 
